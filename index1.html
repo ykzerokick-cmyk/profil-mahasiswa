@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Mahasiswa Informatika</title>
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+
+    body{
+      display:flex;
+      min-height:100vh;
+      background:#f4f7fb;
+      color:#333;
+    }
+
+    /* SIDEBAR */
+    .sidebar{
+      width:260px;
+      background:#111827;
+      color:white;
+      padding:30px 20px;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+    }
+
+    .sidebar img{
+      width:140px;
+      height:140px;
+      object-fit:cover;
+      border-radius:15px;
+      border:3px solid #22c55e;
+      margin-bottom:20px;
+    }
+
+    .sidebar h2{
+      margin-bottom:10px;
+    }
+
+    .sidebar a{
+      color:#9ca3af;
+      text-decoration:none;
+      margin:10px 0;
+      transition:0.3s;
+    }
+
+    .sidebar a:hover{
+      color:#22c55e;
+    }
+
+    /* MAIN */
+    .main{
+      flex:1;
+      padding:30px;
+    }
+
+    section{
+      margin-bottom:30px;
+      padding:25px;
+      border-radius:15px;
+      background:white;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    section:hover{
+      transform:translateY(-5px);
+    }
+
+    h1{
+      margin-bottom:10px;
+    }
+
+    h2{
+      margin-bottom:15px;
+      color:#22c55e;
+    }
+
+    .highlight{
+      color:#22c55e;
+      font-weight:bold;
+    }
+
+    /* HOME */
+    .home{
+      display:flex;
+      gap:20px;
+      align-items:center;
+      flex-wrap:wrap;
+    }
+
+    .home img{
+      width:160px;
+      height:160px;
+      object-fit:cover;
+      border-radius:15px;
+    }
+
+        .skills{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+    }
+
+    .skill{
+      background:#e0f2fe;
+      padding:8px 15px;
+      border-radius:20px;
+      font-size:14px;
+    }
+
+    /* FORM */
+    input,textarea{
+      width:100%;
+      padding:10px;
+      margin:8px 0;
+      border-radius:8px;
+      border:1px solid #ccc;
+    }
+
+    button{
+      padding:10px 20px;
+      border:none;
+      border-radius:8px;
+      background:#22c55e;
+      color:white;
+      cursor:pointer;
+    }
+
+    button:hover{
+      background:#16a34a;
+    }
+
+    footer{
+      text-align:center;
+      margin-top:20px;
+      color:#777;
+    }
+
+    /* RESPONSIVE */
+    @media(max-width:768px){
+      body{flex-direction:column}
+      .sidebar{width:100%;flex-direction:row;justify-content:space-around}
+      .sidebar img{display:none}
+    }
+
+  </style>
+</head>
+
+<body>
+
+<div class="sidebar">
+  <h2>INFORMATIKA</h2>
+  <a href="#home">Home</a>
+  <a href="#profil">Profil</a>
+  <a href="#kontak">Kontak</a>
+</div>
+
+<div class="main">
+
+  <section id="home">
+    <h2>Home</h2>
+    <div class="home">
+      <img src="https://image2url.com/r2/default/images/1775663573603-c9321372-fedc-46cd-8c01-e76e9d929ca6.jpeg" alt="image" />
+      <h1>Halo, <span class="highlight">Selamat Datang 👋</span></h1>
+      <p>
+        Selamat datang di website profil saya. Saya adalah mahasiswa Informatika yang sedang belajar 
+		dan berkembang dalam bidang teknologi, desain web, serta pemrograman. Melalui website ini,
+		Anda dapat mengenal saya lebih dekat, melihat profil singkat, dan menghubungi saya dengan mudah.
+      </p>
+      </div>
+  </section>
+
+  <section id="profil">
+    <h2>Profil</h2>
+    <p>Mahasiswa aktif ✅</p>
+
+    <ul>
+      <li>Nama: Ahmad Ridwan Hidayah</li>
+      <li>NIM: 2024018025</li>
+      <li>Jurusan: Informatika</li>
+    </ul>
+
+    <h3 style="margin-top:15px">Keahlian</h3>
+    <div class="skills">
+      <div class="skill">HTML</div>
+      <div class="skill">C++</div>
+      <div class="skill">MySQL</div>
+    </div>
+  </section>
+
+  <section id="kontak">
+    <h2>Kontak</h2>
+    <form>
+      <input type="text" placeholder="Nama">
+      <input type="email" placeholder="Email">
+      <textarea rows="4" placeholder="Pesan"></textarea>
+      <button>Kirim</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2026 Portfolio Mahasiswa Informatika</p>
+  </footer>
+
+</div>
+
+</body>
+</html>
